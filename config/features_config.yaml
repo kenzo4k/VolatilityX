@@ -1,0 +1,22 @@
+# features_config.yaml
+# Configuration for feature engineering pipeline
+
+version: "1.0.0"
+last_updated: "2026-07-04"
+
+features:
+  # Add your features here as you develop them
+  # Example:
+  # - name: feature_1
+  #   type: numeric
+  #   description: Description of feature 1
+  #   transformation: standard_scaler
+  
+  # - name: feature_2
+  #   type: categorical
+  #   description: Description of feature 2
+  #   transformation: one_hot_encoder
+
+metadata:
+  description: "Feature configuration for the project"
+  author: "Your Name"
