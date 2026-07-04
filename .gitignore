@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+
+# Data files (except small sample data)
+*.csv
+*.xlsx
+*.parquet
+*.pkl
+*.h5
+*.db
+*.sqlite
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Project specific
+data/processed/
+data/raw/
